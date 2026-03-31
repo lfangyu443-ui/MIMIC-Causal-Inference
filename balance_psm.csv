@@ -1,0 +1,17 @@
+Variable,SMD_before,SMD_after,Balanced
+age_at_icu,0.082,0.013,Yes
+gender_male,0.1,0.013,Yes
+cancer_solid,0.116,0.06,Yes
+metastatic,0.079,0.014,Yes
+sofa_total,0.38,0.031,Yes
+hr_mean,0.219,0.025,Yes
+rr_mean,0.553,0.021,Yes
+map_mean,0.001,0.011,Yes
+lactate_mean,0.186,0.024,Yes
+creatinine_mean,0.008,0.007,Yes
+wbc_mean,0.002,0.002,Yes
+hb_mean,0.008,0.052,Yes
+platelets_mean,0.111,0.019,Yes
+sodium_mean,0.156,0.059,Yes
+pao2_mean,0.707,0.012,Yes
+ph_mean,0.191,0.004,Yes
