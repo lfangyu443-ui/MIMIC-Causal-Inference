@@ -56,6 +56,10 @@ numpy
 scikit-learn
 matplotlib
 ```
+## Tools Used
+![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat&logo=google-cloud&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
 
 ## How to Run
 1. Run SQL scripts in order (01 → 07) in Google BigQuery
